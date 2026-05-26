@@ -1,0 +1,92 @@
+{
+  "name": "Leaf",
+  "scopeName": "source.leaf",
+  "fileTypes": ["leaf"],
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#keywords" },
+    { "include": "#builtins" },
+    { "include": "#constants" },
+    { "include": "#numbers" },
+    { "include": "#operators" },
+    { "include": "#identifiers" }
+  ],
+  "repository": {
+    "comments": {
+      "name": "comment.line.double-slash.leaf",
+      "match": "//.*$"
+    },
+    "strings": {
+      "name": "string.quoted.double.leaf",
+      "begin": "\"",
+      "end": "\"",
+      "patterns": [
+        {
+          "name": "variable.other.interpolated.leaf",
+          "match": "<[a-zA-Z_][a-zA-Z0-9_]*>"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.leaf",
+          "match": "\\b(if|elseif|else|while|for|break|skip|return)\\b"
+        },
+        {
+          "name": "keyword.declaration.leaf",
+          "match": "\\b(fun)\\b"
+        }
+      ]
+    },
+    "builtins": {
+      "name": "support.function.builtin.leaf",
+      "match": "\\b(print|str|int|float|bool)\\b"
+    },
+    "constants": {
+      "patterns": [
+        {
+          "name": "constant.language.boolean.leaf",
+          "match": "\\b(true|false)\\b"
+        },
+        {
+          "name": "constant.language.null.leaf",
+          "match": "\\bnull\\b"
+        }
+      ]
+    },
+    "numbers": {
+      "name": "constant.numeric.leaf",
+      "match": "\\b[0-9]+(\\.[0-9]+)?\\b"
+    },
+    "operators": {
+      "patterns": [
+        {
+          "name": "keyword.operator.comparison.leaf",
+          "match": "(==|!=|<=|>=|<|>)"
+        },
+        {
+          "name": "keyword.operator.logical.leaf",
+          "match": "(&&|\\|\\||!)"
+        },
+        {
+          "name": "keyword.operator.arrow.leaf",
+          "match": "->"
+        },
+        {
+          "name": "keyword.operator.assignment.leaf",
+          "match": "(?<![=!<>])=(?!=)"
+        },
+        {
+          "name": "keyword.operator.arithmetic.leaf",
+          "match": "[+\\-*/%]"
+        }
+      ]
+    },
+    "identifiers": {
+      "name": "variable.other.leaf",
+      "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*\\b"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "leaf-language",
+  "displayName": "Leaf Language",
+  "description": "Syntax highlighting for the Leaf programming language (.leaf files)",
+  "version": "1.0.0",
+  "publisher": "777rupture",
+  "engines": { "vscode": "^1.70.0" },
+  "categories": ["Programming Languages"],
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/777rupture/leaf"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "leaf",
+        "aliases": ["Leaf", "leaf"],
+        "extensions": [".leaf"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "leaf",
+        "scopeName": "source.leaf",
+        "path": "./syntaxes/leaf.tmLanguage.json"
+      }
+    ]
+  }
+}
